@@ -2,7 +2,7 @@
 
 * [Home](Home)
 
-  **Getting Started**
+**Getting Started**
    * [Install](Install)
    * [Update](Update)
    * [Command Reference](Command)
