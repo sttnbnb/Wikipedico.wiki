@@ -5,6 +5,7 @@
 **Getting Started**
 * [Install](Install)
 * [Update](Update)
+* [GameMode](Mode)
 * [Command Reference](Command)
   * [General](Command#general)
   * [Gamemaster](Command#gamemaster)
