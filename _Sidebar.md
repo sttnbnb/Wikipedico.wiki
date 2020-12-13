@@ -5,12 +5,15 @@
 **Getting Started**
 * [Install](Install)
 * [Update](Update)
-* [GameMode](Mode)
 * [Command Reference](Command)
   * [General](Command#general)
   * [Gamemaster](Command#gamemaster)
   * [Development](Command#development)
   * [Server](Command#server)
+
+**Game**
+* [StartGame](Start game)
+* [GameMode](Mode)
 
 **Help**
 * [FQA](FQA)
