@@ -11,7 +11,10 @@
   * [Development](Command#development)
   * [Server](Command#server)
 
-**Questions**
+**Help**
+* [FQA](FQA)
+* [Get Help](Help)
+
+**Other**
 * [config.yml](config.yml)
 * [variables.csv](variables.csv)
-* [FQA](FQA)
