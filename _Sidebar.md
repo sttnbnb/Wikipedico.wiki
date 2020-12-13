@@ -12,7 +12,7 @@
   * [Server](Command#server)
 
 **Game**
-* [StartGame](Start game)
+* [StartGame](Startgame)
 * [GameMode](Mode)
 
 **Help**
