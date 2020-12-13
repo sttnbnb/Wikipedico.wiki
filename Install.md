@@ -1,4 +1,4 @@
-# Installation
+##  How to install Wikipedico
 
 1. Wikipedico,Skript,skQuaryを導入
 2. コンソール,またはクライアントで `/install` を実行
