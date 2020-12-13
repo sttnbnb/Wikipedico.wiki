@@ -1,4 +1,4 @@
-Wikipedicoには[General](https://github.com/Shima-710/Wikipedico/wiki/Command#general),[Gamemaster](https://github.com/Shima-710/Wikipedico/wiki/Command#gamemaster),[Development](https://github.com/Shima-710/Wikipedico/wiki/Command#development),[Server](https://github.com/Shima-710/Wikipedico/wiki/Command#server)の4種類のコマンド群が存在します。それぞれは用途・権限で分類されています。
+Wikipedicoには [General](https://github.com/Shima-710/Wikipedico/wiki/Command#general), [Gamemaster](https://github.com/Shima-710/Wikipedico/wiki/Command#gamemaster), [Development](https://github.com/Shima-710/Wikipedico/wiki/Command#development), [Server](https://github.com/Shima-710/Wikipedico/wiki/Command#server) の4種類のコマンド群が存在します。それぞれは用途・権限で分類されています。
 
 ***
 
