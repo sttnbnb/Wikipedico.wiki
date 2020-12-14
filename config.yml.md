@@ -25,4 +25,10 @@ Shop:
     #（略）
   Sell: # 買取価格
     #（略）
+Chest:
+  apple:
+    spawn: # trueで出る、falseで出ない
+    amount: # 量
+    chance: # 確率
+  #（略）
 ```
