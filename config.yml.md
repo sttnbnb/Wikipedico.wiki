@@ -20,15 +20,15 @@ MaxChestSlotOccupancy: # 一つのチェストから出るアイテム量（チ�
 BlockDestroyTime: # ブロック消滅までの時間（秒）
 YukidamaAmount: # 雪を掘った時に出る雪玉の量
 YukidamaExplosionPower: # 雪玉爆弾の威力
-Shop:
-  Buy: # 販売価格
-    #（略）
-  Sell: # 買取価格
-    #（略）
 Chest:
   apple:
     spawn: # trueで出る、falseで出ない
     amount: # 量
     chance: # 確率
   #（略）
+Shop:
+  Buy: # 販売価格
+    #（略）
+  Sell: # 買取価格
+    #（略）
 ```
